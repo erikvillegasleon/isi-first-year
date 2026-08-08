@@ -24,11 +24,11 @@ python manage.py startapp subjects
 
 The `subjects` app will manage academic subjects, units, and study resources.
 
-# Git
+# 2026-08-08 - Git
 
 ## Send Changes to a Repository
 
-In a project, I always have the responsibility of saving every change and giving information about it. To do this, we have the tool Git, which helps us handle these changes and manage them.
+In a project, I am responsible for saving changes and describing them clearly. To do this, we have the tool Git, which helps us handle these changes and manage them.
 
 The command to add an edited document is:
 
@@ -46,12 +46,37 @@ After that command:
 
 ```bash
 git commit -m "description of the change"
+
+git commit -m "docs: add project structure notes"
+git commit -m "feat: add subjects app"
+git commit -m "fix: correct subject model"
+
+
 ```
 
-For the description of the change, it is recommended to use keywords to avoid confusing our co-workers.
+For commit messages, it is recommended to use clear and descriptive keywords to avoid confusing collaborators.
 
 Finally, the command is:
 
 ```bash
 git push origin "branch_name"
 ```
+
+
+
+
+## Change the Repository Name 
+
+To change the repository name, I went to the repository settings on GitHub.
+
+Then, I changed the repository name and clicked the **Rename** button.
+
+After changing the name on GitHub, I needed to update the remote URL in my local repository.
+
+```bash
+git remote set-url origin https://github.com/your-username/your-new-repository-name.git
+```
+
+The `origin` remote represents the connection between my local repository and GitHub.
+
+This command updates the remote URL after the repository name changes.
